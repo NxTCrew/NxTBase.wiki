@@ -15,7 +15,7 @@ To add the NxT library to your project, add the following line to your build.gra
 
 
 ```gradle.kts
-compileOnly("nxt:nxtbase:0.1.1")
+compileOnly("nxt:nxtbase:0.1.2")
 ```
 
 Once you've added the NxT library to your project, you're ready to start using the API.
