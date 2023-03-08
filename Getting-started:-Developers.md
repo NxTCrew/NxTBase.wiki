@@ -2,7 +2,7 @@ Welcome to the NxT Plugin Ecosystem API, a powerful tool for extending and custo
 
 ## Getting Started with the NxT API
 
-To get started with the NxT API, you'll need to add the NxT library to your project. The library is available on the Flawcra maven repository at https://repo.flawcra.cc/releases. You can also just use the mirror repository for simpler usage.
+To get started with the NxT API, you'll need to add the NxT library to your project. The library is available on the FlawCra maven repository at https://repo.flawcra.cc/releases. You can also just use the mirror repository for simpler usage.
 
 ```gradle.kts
 repositories {
